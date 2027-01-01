@@ -14,6 +14,7 @@ dependencies:
     - paragraphs
     - path
     - text
+    - text_with_summary
 id: node.trigger.default
 targetEntityType: node
 bundle: trigger

@@ -1,24 +1,12 @@
 {
-    "_hash": "e94d9f4ceade189b3a80514a65be1da74315b14ab37c37efb012c5e33c69b6ae",
+    "_hash": "07182abdf86b69912ed04f49eecb1b0ab50b066d558e289a3f795ba361ad7d66",
     "patches": {
-        "drupal/core": [
-            {
-                "package": "drupal/core",
-                "description": "Unable to save list (integer) field if 0 is used as value and field has data (#3534125)",
-                "url": "https://git.drupalcode.org/project/drupal/-/merge_requests/12623.patch",
-                "sha256": "e2333e42db1a8e69d91252d02c92fe9c1f46f253869e8f1b991f5ad50a3fa750",
-                "depth": 2,
-                "extra": {
-                    "provenance": "root"
-                }
-            }
-        ],
         "drupal/social_media_links": [
             {
                 "package": "drupal/social_media_links",
                 "description": "Add Discord and Twitch fields (#3467542)",
-                "url": "https://git.drupalcode.org/project/social_media_links/-/merge_requests/52.patch",
-                "sha256": "be433841d847f5190d3feb31855294b2dcbbca77565bacb9c725112bd3393843",
+                "url": "https://git.drupalcode.org/project/social_media_links/-/merge_requests/52.diff",
+                "sha256": "f2aa7a9bdf09dd2af26c97738ac646fd0ad47a6c0f03fa02ba9b3dec36de2ba6",
                 "depth": 1,
                 "extra": {
                     "provenance": "root"

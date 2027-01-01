@@ -7,7 +7,7 @@ dependencies:
     - node.type.static_page
   module:
     - path
-    - text
+    - text_with_summary
 id: node.static_page.default
 targetEntityType: node
 bundle: static_page
@@ -41,6 +41,11 @@ content:
     region: content
     settings:
       display_label: true
+    third_party_settings: {  }
+  simple_sitemap:
+    weight: 10
+    region: content
+    settings: {  }
     third_party_settings: {  }
   status:
     type: boolean_checkbox

@@ -8,7 +8,7 @@ dependencies:
     - filter.format.plain_text
     - node.type.trigger
   module:
-    - text
+    - text_with_summary
 id: node.trigger.body
 field_name: body
 entity_type: node
