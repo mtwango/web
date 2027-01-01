@@ -5,6 +5,7 @@ dependencies:
   config:
     - field.field.paragraph.reference.field_description
     - field.field.paragraph.reference.field_name
+    - field.field.paragraph.reference.field_reference
     - paragraphs.paragraphs_type.reference
   module:
     - text
@@ -20,12 +21,13 @@ content:
     third_party_settings: {  }
     weight: 1
     region: content
-  field_name:
-    type: string
+  field_reference:
+    type: entity_reference_label
     label: above
     settings:
-      link_to_entity: false
+      link: false
     third_party_settings: {  }
     weight: 0
     region: content
-hidden: {  }
+hidden:
+  field_name: true

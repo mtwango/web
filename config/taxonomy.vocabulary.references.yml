@@ -1,0 +1,9 @@
+uuid: a1f9b267-1f78-4d7d-96d8-92da5119c9a9
+langcode: en
+status: true
+dependencies: {  }
+name: References
+vid: references
+description: 'Object references that are available from scripts.'
+weight: 0
+new_revision: true
