@@ -1,11 +1,11 @@
 <?php
 
-use Drupal\Core\Extension\ThemeSettingsProvider;
-
 /**
  * @file
  * Lists available colors and color schemes for the Bootstrap Barrio theme.
  */
+
+use Drupal\Core\Extension\ThemeSettingsProvider;
 
 $info = [
   // Available colors and color labels used in theme.
