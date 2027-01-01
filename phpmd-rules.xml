@@ -25,7 +25,9 @@
     <exclude name="CamelCaseParameterName" />
   </rule>
   <rule ref="rulesets/design.xml" />
-  <rule ref="rulesets/naming.xml" />
+  <rule ref="rulesets/naming.xml">
+    <exclude name="LongMethodName" />
+  </rule>
   <rule ref="rulesets/unusedcode.xml">
     <exclude name="UnusedFormalParameter" />
   </rule>
