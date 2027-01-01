@@ -5,6 +5,7 @@ dependencies:
   config:
     - field.field.node.trigger.body
     - field.field.node.trigger.field_arguments
+    - field.field.node.trigger.field_content
     - field.field.node.trigger.field_entity
     - field.field.node.trigger.field_note
     - field.field.node.trigger.field_references
@@ -34,6 +35,13 @@ content:
       link: ''
     third_party_settings: {  }
     weight: 4
+    region: content
+  field_content:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
     region: content
   field_entity:
     type: entity_reference_label
