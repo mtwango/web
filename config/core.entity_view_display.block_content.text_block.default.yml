@@ -4,7 +4,6 @@ status: true
 dependencies:
   config:
     - block_content.type.text_block
-    - field.field.block_content.text_block.body
     - field.field.block_content.text_block.field_content
   module:
     - text
@@ -20,5 +19,4 @@ content:
     third_party_settings: {  }
     weight: 0
     region: content
-hidden:
-  body: true
+hidden: {  }

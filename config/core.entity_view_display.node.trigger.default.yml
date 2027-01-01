@@ -3,7 +3,6 @@ langcode: en
 status: true
 dependencies:
   config:
-    - field.field.node.trigger.body
     - field.field.node.trigger.field_arguments
     - field.field.node.trigger.field_content
     - field.field.node.trigger.field_entity
@@ -20,13 +19,6 @@ targetEntityType: node
 bundle: trigger
 mode: default
 content:
-  body:
-    type: text_default
-    label: hidden
-    settings: {  }
-    third_party_settings: {  }
-    weight: 1
-    region: content
   field_arguments:
     type: entity_reference_revisions_entity_view
     label: above
