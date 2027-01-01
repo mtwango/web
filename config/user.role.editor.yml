@@ -11,12 +11,12 @@ dependencies:
   module:
     - filter
     - media
+    - navigation
     - node
     - paragraphs
     - path
     - system
     - taxonomy
-    - toolbar
 id: editor
 label: Editor
 weight: -8
@@ -25,9 +25,9 @@ permissions:
   - 'access administration pages'
   - 'access content overview'
   - 'access media overview'
+  - 'access navigation'
   - 'access site in maintenance mode'
   - 'access taxonomy overview'
-  - 'access toolbar'
   - 'create image media'
   - 'create media'
   - 'create static_page content'

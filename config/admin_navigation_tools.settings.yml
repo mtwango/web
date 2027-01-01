@@ -1,0 +1,149 @@
+_core:
+  default_config_hash: xkX9RcCKzTYUv9HHGTt3GmvlFMxTVJlhf_ScwV-QrLk
+enabled: true
+nested_style: inline
+items:
+  -
+    id: index
+    label: Index
+    description: 'Opens the administration overview, with every admin page grouped by section.'
+    type: route
+    target: system.admin_index
+    parent: ''
+    enabled: true
+    weight: 0
+  -
+    id: flush_group
+    label: 'Flush all caches'
+    description: "Clears all of Drupal's caches at once. Its submenu clears them one at a time."
+    type: route
+    target: admin_navigation_tools.flush_all
+    parent: ''
+    enabled: true
+    weight: 1
+  -
+    id: flush_cssjs
+    label: 'Flush CSS and JavaScript'
+    description: 'Rebuilds the combined CSS and JavaScript files. Use it when a style or script change does not show up.'
+    type: route
+    target: admin_navigation_tools.flush_cssjs
+    parent: flush_group
+    enabled: true
+    weight: 0
+  -
+    id: flush_plugins
+    label: 'Flush plugins cache'
+    description: 'Forgets the cached list of plugins (blocks, fields, filters and the like) so new or changed ones are found.'
+    type: route
+    target: admin_navigation_tools.flush_plugins
+    parent: flush_group
+    enabled: true
+    weight: 1
+  -
+    id: flush_render
+    label: 'Flush render cache'
+    description: 'Discards the stored HTML of pages and blocks so they are built again with current content and settings.'
+    type: route
+    target: admin_navigation_tools.flush_render
+    parent: flush_group
+    enabled: true
+    weight: 2
+  -
+    id: flush_routing
+    label: 'Flush routing and links cache'
+    description: "Rebuilds the site's routes and menu links. Use it when a new page or menu entry does not appear."
+    type: route
+    target: admin_navigation_tools.flush_routing
+    parent: flush_group
+    enabled: true
+    weight: 3
+  -
+    id: flush_static
+    label: 'Flush static cache'
+    description: 'Resets values Drupal keeps in memory while handling a request. It only lasts for that request, so on its own it rarely changes anything.'
+    type: route
+    target: admin_navigation_tools.flush_static
+    parent: flush_group
+    enabled: true
+    weight: 4
+  -
+    id: flush_twig
+    label: 'Flush twig cache'
+    description: 'Deletes the compiled Twig templates so changes to template files take effect.'
+    type: route
+    target: admin_navigation_tools.flush_twig
+    parent: flush_group
+    enabled: true
+    weight: 5
+  -
+    id: flush_views
+    label: 'Flush views cache'
+    description: 'Clears the cached results and output of Views.'
+    type: route
+    target: admin_navigation_tools.flush_views
+    parent: flush_group
+    enabled: true
+    weight: 6
+  -
+    id: rebuild_theme
+    label: 'Rebuild theme registry'
+    description: 'Rebuilds the theme registry so new or renamed templates and theme functions are picked up.'
+    type: route
+    target: admin_navigation_tools.rebuild_theme
+    parent: flush_group
+    enabled: true
+    weight: 7
+  -
+    id: flush_opcache_only
+    label: OPcache
+    description: "Discards PHP's compiled code so changed .php files take effect. Only works if the server runs OPcache."
+    type: route
+    target: admin_navigation_tools.flush_opcache
+    parent: ''
+    enabled: false
+    weight: 2
+  -
+    id: flush_apcu_only
+    label: APCu
+    description: 'Empties the in-memory APCu store that Drupal and some libraries use. Only works if the APCu extension is installed.'
+    type: route
+    target: admin_navigation_tools.flush_apcu
+    parent: ''
+    enabled: false
+    weight: 3
+  -
+    id: purge_litespeed_only
+    label: LiteSpeed
+    description: "Purges the LiteSpeed web server's page cache so visitors get the latest pages. Only on LiteSpeed servers."
+    type: route
+    target: admin_navigation_tools.purge_litespeed
+    parent: ''
+    enabled: false
+    weight: 4
+  -
+    id: run_cron
+    label: 'Run cron'
+    description: 'Runs the scheduled tasks now: search indexing, cleanup, update checks and whatever other modules schedule.'
+    type: route
+    target: system.run_cron
+    parent: ''
+    enabled: true
+    weight: 6
+  -
+    id: run_updates
+    label: 'Run updates'
+    description: 'Opens update.php to apply pending database updates, needed after updating code.'
+    type: url
+    target: /update.php
+    parent: ''
+    enabled: true
+    weight: 7
+  -
+    id: logout
+    label: Logout
+    description: 'Ends your session on this site.'
+    type: route
+    target: user.logout
+    parent: ''
+    enabled: true
+    weight: 8

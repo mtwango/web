@@ -1,6 +1,18 @@
 {
-    "_hash": "07182abdf86b69912ed04f49eecb1b0ab50b066d558e289a3f795ba361ad7d66",
+    "_hash": "b8050a5e93e8b95ecde0101a64e7db9b6c980102054c8988da67e09b29e43ed1",
     "patches": {
+        "drupal/core": [
+            {
+                "package": "drupal/core",
+                "description": "Missing navigation icons on Windows (#3579927)",
+                "url": "https://classic.drupal.org/files/issues/2026-08-17/icon-finder-windows-path.patch",
+                "sha256": "518968a5abb6f2fd41be04a2a19682e2f2a6cc4c412ffa4429609ff9b70b0c19",
+                "depth": 2,
+                "extra": {
+                    "provenance": "root"
+                }
+            }
+        ],
         "drupal/social_media_links": [
             {
                 "package": "drupal/social_media_links",
