@@ -1,7 +1,7 @@
 name: SphereServer
 type: theme
 description: 'SphereServer custom theme based on Bootstrap Barrio.'
-core_version_requirement: ^10.3 || ^11
+core_version_requirement: ^11 | ^12
 base theme: bootstrap_barrio
 
 libraries:

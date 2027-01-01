@@ -6,6 +6,7 @@ dependencies:
     - core.entity_view_mode.node.teaser
     - field.field.node.trigger.body
     - field.field.node.trigger.field_arguments
+    - field.field.node.trigger.field_content
     - field.field.node.trigger.field_entity
     - field.field.node.trigger.field_note
     - field.field.node.trigger.field_references
@@ -19,7 +20,7 @@ targetEntityType: node
 bundle: trigger
 mode: teaser
 content:
-  body:
+  field_content:
     type: text_trimmed
     label: hidden
     settings:
@@ -28,6 +29,7 @@ content:
     weight: 0
     region: content
 hidden:
+  body: true
   field_arguments: true
   field_entity: true
   field_note: true

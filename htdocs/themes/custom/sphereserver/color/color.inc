@@ -5,6 +5,8 @@
  * Lists available colors and color schemes for the Bootstrap Barrio theme.
  */
 
+use Drupal\Core\Extension\ThemeSettingsProvider;
+
 $info = [
   // Available colors and color labels used in theme.
   'fields' => [
@@ -123,7 +125,7 @@ $info = [
     'drupalSettings' => [
       'color' => [
         // Put the logo path into JavaScript for the live preview.
-        'logo' => \Drupal::service('Drupal\Core\Extension\ThemeSettingsProvider')->getSetting('logo.url', 'sphereserver'),
+        'logo' => \Drupal::service(ThemeSettingsProvider::class)->getSetting('logo.url', 'sphereserver'),
       ],
     ],
   ],

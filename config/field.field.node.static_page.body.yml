@@ -8,7 +8,7 @@ dependencies:
     - filter.format.plain_text
     - node.type.static_page
   module:
-    - text
+    - text_with_summary
 id: node.static_page.body
 field_name: body
 entity_type: node

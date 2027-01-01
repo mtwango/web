@@ -23,44 +23,46 @@
         }
     ],
     "require": {
-        "composer/installers": "^2.3",
+        "composer/installers": "^2.4",
         "cweagans/composer-patches": "^2.0",
-        "drupal/admin_toolbar": "^3.6",
+        "drupal/admin_navigation": "^1.1",
+        "drupal/admin_toolbar": "^3.8",
         "drupal/antibot": "^2.0",
-        "drupal/better_exposed_filters": "^7.2",
+        "drupal/better_exposed_filters": "^8.0",
         "drupal/bootstrap_barrio": "^5.5",
         "drupal/cache_control_override": "^2.1",
         "drupal/config_ignore": "^3.4",
-        "drupal/core-composer-scaffold": "^11.4",
-        "drupal/core-recommended": "^11.4",
+        "drupal/core-composer-scaffold": "^11.5",
+        "drupal/core-recommended": "^11.5",
         "drupal/easy_breadcrumb": "^2.0",
         "drupal/gin": "^5.0",
+        "drupal/gin_toolbar": "^3.0",
         "drupal/manage_display": "^3.0",
         "drupal/metatag": "^2.2",
-        "drupal/paragraphs": "^1.23",
+        "drupal/paragraphs": "^1.24",
         "drupal/pathauto": "^1.16",
         "drupal/quick_node_clone": "^1.22",
-        "drupal/redirect": "^1.13",
+        "drupal/redirect": "^1.14",
         "drupal/robotstxt": "^1.6",
         "drupal/simple_sitemap": "^4.2",
-        "drupal/smtp": "^1.4",
+        "drupal/smtp": "^1.6",
         "drupal/social_auth": "^4.1",
         "drupal/social_auth_facebook": "^4.0",
         "drupal/social_auth_github": "^4.0",
         "drupal/social_auth_google": "^4.0",
-        "drupal/social_media_links": "^2.10",
+        "drupal/social_media_links": "^2.12",
         "drupal/taxonomy_access_fix": "^4.0",
         "drupal/token": "^1.17",
-        "drush/drush": "^13.8"
+        "drush/drush": "^15.0"
     },
     "require-dev": {
-        "drupal/core-dev": "^11.4",
+        "drupal/core-dev": "^11.5",
         "drupal/devel": "^5.5",
         "drupal/masquerade": "^2.2",
         "phpcompatibility/php-compatibility": "dev-develop",
-        "phpmd/phpmd": "^2.15",
+        "phpmd/phpmd": "^3.0",
         "phpstan/phpstan-strict-rules": "^2.1",
-        "vimeo/psalm": "^6.21"
+        "vimeo/psalm": "^7.62"
     },
     "conflict": {
         "drupal/drupal": "*"
@@ -77,6 +79,11 @@
             "phpstan/extension-installer": true,
             "symfony/runtime": true,
             "tbachert/spi": true
+        },
+        "policy": {
+            "advisories": {
+                "block": false
+            }
         },
         "sort-packages": true
     },
@@ -136,10 +143,10 @@
         },
         "patches": {
             "drupal/core": {
-                "Unable to save list (integer) field if 0 is used as value and field has data (#3534125)": "https://git.drupalcode.org/project/drupal/-/merge_requests/12623.patch"
+                "Missing navigation icons on Windows (#3579927)": "https://classic.drupal.org/files/issues/2026-08-17/icon-finder-windows-path.patch"
             },
             "drupal/social_media_links": {
-                "Add Discord and Twitch fields (#3467542)": "https://git.drupalcode.org/project/social_media_links/-/merge_requests/52.patch"
+                "Add Discord and Twitch fields (#3467542)": "https://git.drupalcode.org/project/social_media_links/-/merge_requests/52.diff"
             }
         }
     }

@@ -5,8 +5,10 @@ dependencies:
   config:
     - block_content.type.text_block
     - field.field.block_content.text_block.body
+    - field.field.block_content.text_block.field_content
   module:
     - text
+    - text_with_summary
 id: block_content.text_block.default
 targetEntityType: block_content
 bundle: text_block
@@ -21,6 +23,14 @@ content:
       summary_rows: 3
       placeholder: ''
       show_summary: false
+    third_party_settings: {  }
+  field_content:
+    type: text_textarea
+    weight: 27
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
     third_party_settings: {  }
   info:
     type: string_textfield
