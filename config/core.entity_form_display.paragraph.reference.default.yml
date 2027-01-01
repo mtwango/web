@@ -5,6 +5,7 @@ dependencies:
   config:
     - field.field.paragraph.reference.field_description
     - field.field.paragraph.reference.field_name
+    - field.field.paragraph.reference.field_reference
     - paragraphs.paragraphs_type.reference
   module:
     - text
@@ -15,7 +16,7 @@ mode: default
 content:
   field_description:
     type: text_textarea
-    weight: 1
+    weight: 2
     region: content
     settings:
       rows: 2
@@ -28,6 +29,12 @@ content:
     settings:
       size: 20
       placeholder: ''
+    third_party_settings: {  }
+  field_reference:
+    type: options_select
+    weight: 1
+    region: content
+    settings: {  }
     third_party_settings: {  }
 hidden:
   created: true
